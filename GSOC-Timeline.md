@@ -36,3 +36,7 @@ More analytically:
 - Html applications can be resized from the side menu. It automatically aligns them to fit the screen.
 - Launchers created to run the necessary Windows commands with a single click in the batchfile.
 - Documentation fininished during the last week.
+
+### Follow up
+
+Make a presentation about it and maybe help with any problem arising.
